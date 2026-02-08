@@ -1,0 +1,21 @@
+Autumn — Sample Output
+======================
+
+Scanning folder: test_downloads/
+
+Moving: screenshot_001.png → Images/
+Moving: lecture_notes.pdf → PDF/
+Moving: setup.exe → Executables/
+Moving: song.mp3 → Audio/
+Moving: project.py → Code/
+
+----------------------
+
+Summary:
+Images: 59
+Video: 5
+Executables: 2
+Audio: 1
+PDF: 3
+Code: 4
+Others: 3
